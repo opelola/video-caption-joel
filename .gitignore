@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# session render scratch (in case anyone runs the skill inside the repo)
+caps_frames/
+overlays_frames/
+cta_frames/
+*.mp4
+*.wav
+!fonts/*.ttf

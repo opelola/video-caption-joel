@@ -1,0 +1,6 @@
+# video-caption-joel — Python deps (run: pip install -r requirements.txt)
+# The skill's doctor (helpers/check_deps.py) auto-installs these too.
+pillow
+numpy
+openai-whisper
+# System (NOT pip): ffmpeg + ffprobe on PATH, and a cached Whisper model.
